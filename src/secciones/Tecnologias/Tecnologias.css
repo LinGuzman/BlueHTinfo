@@ -1,0 +1,39 @@
+.tecnologias {
+  background: var(--color-celeste-suave);
+}
+
+.tecnologias-listado {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.tecnologia-elemento {
+  padding: 25px 18px;
+  text-align: center;
+  color: var(--color-primario);
+  background: white;
+  border: 1px solid #d3e3f4;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  transition: transform var(--transicion);
+}
+
+.tecnologia-elemento:hover {
+  transform: translateY(-3px);
+}
+
+@media (max-width: 850px) {
+  .tecnologias-listado {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .tecnologias-listado {
+    grid-template-columns: 1fr;
+  }
+}

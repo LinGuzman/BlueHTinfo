@@ -1,0 +1,32 @@
+:root {
+  color-scheme: light;
+
+  --color-primario: #2263bc;
+  --color-secundario: #2c77cb;
+  --color-azul-profundo: #1d54af;
+  --color-acento: #64afe8;
+  --color-celeste-suave: #eaf4ff;
+
+  --color-fondo: #ffffff;
+  --color-superficie: #f5f7fa;
+  --color-blanco: #ffffff;
+  --color-borde: #dee6ef;
+
+  --color-texto: #1d54af;
+  --color-texto-secundario: #526780;
+
+  --fuente-principal: 'Inter Variable', Arial, sans-serif;
+  --fuente-titulos: 'Space Grotesk Variable', Arial, sans-serif;
+
+  --ancho-contenedor: 1280px;
+  --altura-cabecera: 80px;
+
+  --radio-pequeno: 8px;
+  --radio-borde: 12px;
+  --radio-grande: 24px;
+
+  --sombra-suave: 0 4px 16px rgb(34 99 188 / 6%);
+  --sombra-media: 0 12px 36px rgb(34 99 188 / 10%);
+
+  --transicion: 250ms ease;
+}

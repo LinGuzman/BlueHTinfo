@@ -1,0 +1,110 @@
+.robotica-visual {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 540px;
+  padding: 35px 20px;
+  overflow: hidden;
+  color: var(--color-primario);
+  background: radial-gradient(
+    circle,
+    #dceeff,
+    #f5faff 75%
+  );
+  border: 1px solid var(--color-borde);
+  border-radius: 26px;
+}
+
+.robotica-anillo {
+  position: absolute;
+  aspect-ratio: 1;
+  border: 1px solid #bdd8ef;
+  border-radius: 50%;
+}
+
+.anillo-uno {
+  width: 55%;
+}
+
+.anillo-dos {
+  width: 85%;
+}
+
+.robotica-centro {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  z-index: 2;
+}
+
+.robotica-imagen {
+  width: 68%;
+  max-width: 300px;
+  height: auto;
+  max-height: 440px;
+  object-fit: contain;
+  filter: drop-shadow(
+    0 15px 20px rgb(34 99 188 / 15%)
+  );
+}
+
+.robotica-elemento {
+  position: absolute;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px 15px;
+  background: white;
+  border: 1px solid var(--color-borde);
+  border-radius: 10px;
+  box-shadow: var(--sombra-suave);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.elemento-microfono {
+  top: 14%;
+  left: 4%;
+}
+
+.elemento-audio {
+  right: 4%;
+  bottom: 35%;
+}
+
+.elemento-conexion {
+  left: 5%;
+  bottom: 17%;
+}
+
+.robotica-nota {
+  position: absolute;
+  bottom: 12px;
+  color: var(--color-texto-secundario);
+  font-size: 11px;
+}
+
+@media (max-width: 500px) {
+  .robotica-visual {
+    min-height: 400px;
+    padding: 25px 10px;
+  }
+
+  .robotica-imagen {
+    width: 75%;
+    max-width: 230px;
+  }
+
+  .robotica-elemento {
+    padding: 8px;
+    font-size: 10px;
+    gap: 5px;
+  }
+
+  .robotica-elemento svg {
+    width: 16px;
+    height: 16px;
+  }
+}

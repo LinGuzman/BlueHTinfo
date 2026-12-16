@@ -1,0 +1,60 @@
+.pie-pagina {
+  padding: 45px 0 22px;
+  background: var(--color-superficie);
+  border-top: 1px solid var(--color-borde);
+}
+
+.pie-contenido {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 35px;
+  padding-bottom: 35px;
+}
+
+.pie-marca {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--color-primario);
+  font-family: var(--fuente-titulos);
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.pie-marca img {
+  object-fit: contain;
+}
+
+.pie-identidad p {
+  margin-top: 12px;
+  color: var(--color-texto-secundario);
+  font-size: 13px;
+}
+
+.pie-enlaces {
+  display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+
+.pie-enlaces a {
+  font-size: 13px;
+  color: var(--color-texto-secundario);
+}
+
+.pie-enlaces a:hover {
+  color: var(--color-primario);
+}
+
+.pie-inferior {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-top: 22px;
+  border-top: 1px solid var(--color-borde);
+  color: var(--color-texto-secundario);
+  font-size: 12px;
+}

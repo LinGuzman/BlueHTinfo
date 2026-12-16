@@ -1,0 +1,69 @@
+.funcionamiento-pasos {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 32px;
+}
+
+.funcionamiento-paso {
+  position: relative;
+  padding: 28px 22px;
+  text-align: center;
+  background: var(--color-superficie);
+  border: 1px solid var(--color-borde);
+  border-radius: 18px;
+}
+
+.funcionamiento-numero {
+  display: block;
+  margin-bottom: 20px;
+  color: var(--color-secundario);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.funcionamiento-icono {
+  display: grid;
+  place-items: center;
+  width: 74px;
+  height: 74px;
+  margin: 0 auto 25px;
+  color: var(--color-primario);
+  background: var(--color-celeste-suave);
+  border-radius: 50%;
+}
+
+.funcionamiento-paso h3 {
+  font-size: 21px;
+}
+
+.funcionamiento-paso p {
+  margin-top: 15px;
+  color: var(--color-texto-secundario);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.funcionamiento-flecha {
+  position: absolute;
+  right: -28px;
+  top: 50%;
+  color: var(--color-secundario);
+}
+
+@media (max-width: 950px) {
+  .funcionamiento-pasos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .funcionamiento-flecha {
+    display: none;
+  }
+}
+
+@media (max-width: 500px) {
+  .funcionamiento-pasos {
+    grid-template-columns: 1fr;
+  }
+}

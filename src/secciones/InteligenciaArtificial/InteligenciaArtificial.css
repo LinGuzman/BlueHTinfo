@@ -1,0 +1,80 @@
+.ia-conversacion {
+  overflow: hidden;
+  background: white;
+  border: 1px solid var(--color-borde);
+  border-radius: 22px;
+  box-shadow: var(--sombra-media);
+}
+
+.ia-cabecera {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 20px;
+  background: var(--color-celeste-suave);
+  border-bottom: 1px solid var(--color-borde);
+}
+
+.ia-cabecera img {
+  object-fit: contain;
+}
+
+.ia-cabecera strong,
+.ia-cabecera small {
+  display: block;
+}
+
+.ia-cabecera small {
+  color: var(--color-texto-secundario);
+  font-size: 12px;
+}
+
+.ia-mensajes {
+  display: grid;
+  gap: 20px;
+  padding: 25px;
+}
+
+.ia-mensaje {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.ia-mensaje svg {
+  margin-top: 9px;
+  flex-shrink: 0;
+  color: var(--color-primario);
+}
+
+.ia-mensaje.usuario {
+  justify-content: flex-end;
+}
+
+.ia-burbuja {
+  max-width: 85%;
+  padding: 13px 17px;
+  font-size: 14px;
+  line-height: 1.7;
+  border-radius: 14px;
+}
+
+.usuario .ia-burbuja {
+  color: white;
+  background: var(--color-primario);
+  border-bottom-right-radius: 4px;
+}
+
+.asistente .ia-burbuja {
+  color: var(--color-texto-secundario);
+  background: var(--color-celeste-suave);
+  border-bottom-left-radius: 4px;
+}
+
+.ia-aviso {
+  padding: 15px;
+  border-top: 1px solid var(--color-borde);
+  color: var(--color-texto-secundario);
+  font-size: 11px;
+  text-align: center;
+}

@@ -1,0 +1,51 @@
+.saltar-contenido {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  z-index: 1000;
+  padding: 12px 20px;
+  color: white;
+  background: var(--color-primario);
+  border-radius: 8px;
+  font-weight: 600;
+  transform: translateY(-150%);
+}
+
+.saltar-contenido:focus {
+  transform: translateY(0);
+}
+
+#contenido-principal:focus {
+  outline: none;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+a,
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media (forced-colors: active) {
+  a:focus-visible,
+  button:focus-visible {
+    outline: 3px solid Highlight;
+  }
+
+  .boton {
+    border: 1px solid ButtonText;
+  }
+}
